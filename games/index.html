@@ -121,6 +121,16 @@ footer a{color:var(--text)}
     <p>The quiet one. Find the hidden words and watch your botanical garden grow with every puzzle.</p>
     <a class="play" href="https://chipcreates.github.io/WordSprout/">Play Word Sprout</a></div></article></div></section>
 
+
+<section><div class="eyebrow">Behind the games</div><h2 class="sec">How each one got built</h2>
+<div class="copy">
+<h3 style="color:var(--text)">🎲 Tabula — the board had to be worth looking at</h3>
+<p>Backgammon is a game you stare at, so I started with the board itself: modeled in Blender, rendered live in 3D, with camera views you can orbit and zoom like you're leaning over a real table. Underneath the polish is a rules engine written in Rust and checked the hard way — test corpus, brute-force cross-checks, fuzzing — because a beautiful board that plays the rules wrong is just furniture. Real match play is all here: the doubling cube, gammons and backgammons, the Crawford rule, even the optional Jacoby rule for the purists. Your players, your saved matches, your leaderboards — all of it lives on your device, and nowhere else.</p>
+<h3 style="color:var(--text)">🕹️ Arctron — a coin-op that never existed</h3>
+<p>This is the arcade cabinet I grew up feeding quarters into, rebuilt from memory and stubbornness. Enemies climb out of the center of a geometric tube — twelve shapes of arena, from circle to figure-eight — and you circle the rim, holding the line. Talons hunt you, Bulwarks split, Lancers plant spikes, Wardens take two hits. There's a zap bomb for when it all goes sideways, a combo multiplier for when it doesn't, and a Daily Challenge that deals every player the same run. Under the neon it's a Rust engine compiled to WebAssembly, because if I'm going to recreate 1982, it's going to run at a modern frame rate.</p>
+<h3 style="color:var(--text)">🌱 Word Sprout — the quick thing that kept growing</h3>
+<p>Word Sprout started as a protest: I was tired of watching ads in games, so I built a simple word search in a day and posted it. Then it wouldn't leave me alone. Now there are 113 hand-curated categories — Animals and Food alongside Chemistry, Legal Terms, and Etymology — and 125,312 bonus words hiding in the grids for anyone who drags out a word that wasn't on the list. Every puzzle feeds the Moonlit Conservatory, a greenhouse of twenty plants from common moss to one very expensive Cosmic Ficus. Ten botanist ranks, twenty-eight achievements, and not a single ad. The quick thing grew up.</p>
+</div></section>
 <section><div class="eyebrow">Why these exist</div><h2 class="sec">Games without the nonsense</h2>
 <div class="copy"><p>I built these because I was tired of watching ads in games. Every Grey Harbor game is free, open in your browser, and finished the moment you start playing — no account wall, no energy timers, no subscription pitch on the third level.</p>
 <p><b>Tabula</b> is for the backgammon players: a photorealistic 3D board, a friend across the table or the computer across the net. <b>Arctron</b> is pure arcade — vector lines, endless waves, and your reflexes against the swarm. <b>Word Sprout</b> is the quiet one: find the hidden words, and watch a botanical garden grow a little with every puzzle.</p>
