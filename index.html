@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grey Harbor — Games &amp; Software</title>
+<meta name="description" content="Grey Harbor builds thoughtful games and software: Tabula, Arctron, and Word Sprout — free to play in your browser, no accounts, no subscriptions, no tracking.">
+<meta property="og:title" content="Grey Harbor — Games &amp; Software">
+<meta property="og:description" content="Thoughtful games and software, built to last. Play Tabula, Arctron, and Word Sprout free in your browser.">
+<meta property="og:type" content="website">
+<style>
+  :root{--bg:#0b0e13;--card:#141a22;--text:#f2f5f7;--muted:#a7b3bd;--line:#26313d;--accent:#ffd24f}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1c2a38,var(--bg));color:var(--text);
+       font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+  header{text-align:center;padding:4.5rem 1.25rem 1rem}
+  h1{font-size:clamp(2.6rem,7vw,4.2rem);margin:0;letter-spacing:.02em}
+  h1 .accent{color:var(--accent)}
+  .tag{color:var(--muted);max-width:38rem;margin:.9rem auto 0;font-size:1.1rem}
+  main{max-width:64rem;margin:0 auto;padding:2.5rem 1.25rem 3rem;display:grid;gap:1.5rem;
+       grid-template-columns:repeat(auto-fit,minmax(min(18rem,100%),1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1.6rem;
+        display:flex;flex-direction:column;gap:.7rem;transition:transform .18s ease,border-color .18s ease}
+  .card:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .kicker{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  h2{margin:0;font-size:1.8rem}
+  p{margin:0;color:var(--muted);flex:1}
+  a.go{display:inline-block;text-align:center;text-decoration:none;font-weight:700;color:#0b0e13;
+       background:var(--accent);border-radius:.7rem;padding:.85rem 1rem;margin-top:.5rem}
+  a.go.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+  footer{text-align:center;color:var(--muted);padding:0 1.25rem 3rem;font-size:.95rem}
+  footer a{color:var(--text)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Grey <span class="accent">Harbor</span></h1>
+  <p class="tag">Thoughtful games and software, built to last — clear interfaces, durable foundations, and no unnecessary complexity.</p>
+</header>
+<main>
+  <section class="card">
+    <div class="kicker">🎮 Games</div>
+    <h2>Play in your browser</h2>
+    <p><strong>Tabula</strong> photorealistic 3D backgammon, <strong>Arctron</strong> vector arcade shooter, and <strong>Word Sprout</strong> word-search adventure. Free on phone, tablet, or desktop — no accounts, no subscriptions, no tracking.</p>
+    <a class="go" href="games/">Play Grey Harbor games</a>
+  </section>
+  <section class="card">
+    <div class="kicker">🛠️ Software</div>
+    <h2>Tools &amp; open source</h2>
+    <p>Small, deliberate software and open-source projects, built with care, clarity, and a long-term view. Simplicity over noise; stability over trends.</p>
+    <a class="go ghost" href="https://github.com/ChipCreates">Grey Harbor on GitHub</a>
+  </section>
+</main>
+<footer>Grey Harbor · <a href="https://www.instagram.com/chipspencer/">@chipspencer on Instagram</a></footer>
+</body>
+</html>
