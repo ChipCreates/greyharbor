@@ -337,7 +337,26 @@ h1 .cold{color:var(--brass-bright)}
 #wordsprout .stage-note .free{color:#5c7a3d}
 @media (max-width:640px){#wordsprout .stage{aspect-ratio:3/4}#wordsprout .stage .poster{object-position:40% center}}
 
-/* ---------- 06 After Dark ---------- */
+/* ---------- 06 Solitude: navy felt, lantern light ---------- */
+#solitude{background:
+  radial-gradient(900px 520px at 50% 0%,rgba(255,180,94,.14),transparent 62%),
+  linear-gradient(180deg,#cfd8b4,#101c2e 14%,#0d1b2e 50%,#0a1424 86%,#0b1326)}
+#solitude .chapter-no{color:var(--lantern)}
+#solitude .chapter-no::after{background:linear-gradient(90deg,var(--lantern),transparent)}
+#solitude h2{color:#f3e7cf}
+#solitude .prose{color:#d9dfec}
+#solitude .margin-note{color:var(--lantern)}
+#solitude .stage{
+  aspect-ratio:1000/1400;max-width:540px;
+  border:1px solid rgba(201,163,92,.55);
+  box-shadow:0 40px 80px rgba(0,0,0,.65),inset 0 0 0 6px rgba(13,27,46,.9),inset 0 0 0 7px rgba(201,163,92,.35);
+}
+#solitude .stage.playing{aspect-ratio:16/10;max-width:960px}
+#solitude .stage .poster{object-position:center}
+#solitude .stage-note{color:#a9b6cc}
+@media (max-width:640px){#solitude .stage.playing{aspect-ratio:auto;height:min(78vh,640px);max-width:100%}}
+
+/* ---------- 07 After Dark ---------- */
 #afterdark{background:
   radial-gradient(1.6px 1.6px at 12% 18%,#fff 50%,transparent 51%),
   radial-gradient(1.2px 1.2px at 28% 8%,#cfe0ff 50%,transparent 51%),
@@ -372,7 +391,7 @@ h1 .cold{color:var(--brass-bright)}
   font-style:italic;color:#eef2ff;border-left:3px solid var(--lantern);padding-left:1.4rem;
 }
 
-/* ---------- 07 The Workbench ---------- */
+/* ---------- 08 The Workbench ---------- */
 #workbench{background:
   repeating-linear-gradient(0deg,rgba(140,170,210,.07) 0 1px,transparent 1px 44px),
   repeating-linear-gradient(90deg,rgba(140,170,210,.07) 0 1px,transparent 1px 44px),
@@ -383,7 +402,7 @@ h1 .cold{color:var(--brass-bright)}
 .bench-photo img{border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.55);border:1px solid rgba(201,163,92,.3)}
 .bench-photo figcaption{font-family:var(--hand);color:var(--brass-bright);margin-top:.9rem;transform:rotate(-1deg)}
 .bench-cards{display:grid;gap:1.3rem;margin-top:3rem}
-@media (min-width:820px){.bench-cards{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:820px){.bench-cards{grid-template-columns:repeat(2,1fr)}}
 .bcard{
   border:1.5px dashed rgba(157,184,232,.45);border-radius:10px;padding:1.6rem;
   background:rgba(20,29,39,.7);position:relative;
@@ -395,7 +414,7 @@ h1 .cold{color:var(--brass-bright)}
 .bcard h3{margin:.2rem 0 .55rem;font-size:1.4rem;color:#f0ead8;font-weight:600}
 .bcard p{margin:0;color:var(--ink-dim);font-size:1rem;line-height:1.65}
 
-/* ---------- 08 The Last Page ---------- */
+/* ---------- 09 The Last Page ---------- */
 #lastpage{background:
   radial-gradient(900px 520px at 50% 0%,rgba(255,180,94,.15),transparent 62%),
   linear-gradient(180deg,#101820,#131e2a 20%,#0d1622)}
@@ -459,9 +478,10 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     <a class="knot" href="#arctron" data-ch="03 · Arctron" aria-label="Stop 3, Arctron">03</a>
     <a class="knot" href="#tabula" data-ch="04 · Tabula" aria-label="Stop 4, Tabula">04</a>
     <a class="knot" href="#wordsprout" data-ch="05 · Word Sprout" aria-label="Stop 5, Word Sprout">05</a>
-    <a class="knot" href="#afterdark" data-ch="06 · After dark" aria-label="Stop 6, After dark">06</a>
-    <a class="knot" href="#workbench" data-ch="07 · The workbench" aria-label="Stop 7, The workbench">07</a>
-    <a class="knot" href="#lastpage" data-ch="08 · The last page" aria-label="Stop 8, The last page">08</a>
+    <a class="knot" href="#solitude" data-ch="06 · Solitude" aria-label="Stop 6, Solitude">06</a>
+    <a class="knot" href="#afterdark" data-ch="07 · After dark" aria-label="Stop 7, After dark">07</a>
+    <a class="knot" href="#workbench" data-ch="08 · The workbench" aria-label="Stop 8, The workbench">08</a>
+    <a class="knot" href="#lastpage" data-ch="09 · The last page" aria-label="Stop 9, The last page">09</a>
   </nav>
   <div class="where" id="rail-where">01 · Arrival</div>
 </div>
@@ -482,9 +502,10 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     <li><a href="#arctron"><span class="mknot" aria-hidden="true">03</span><span class="mname">Arctron</span></a></li>
     <li><a href="#tabula"><span class="mknot" aria-hidden="true">04</span><span class="mname">Tabula</span></a></li>
     <li><a href="#wordsprout"><span class="mknot" aria-hidden="true">05</span><span class="mname">Word Sprout</span></a></li>
-    <li><a href="#afterdark"><span class="mknot" aria-hidden="true">06</span><span class="mname">After dark</span></a></li>
-    <li><a href="#workbench"><span class="mknot" aria-hidden="true">07</span><span class="mname">The workbench</span></a></li>
-    <li><a href="#lastpage"><span class="mknot" aria-hidden="true">08</span><span class="mname">The last page</span></a></li>
+    <li><a href="#solitude"><span class="mknot" aria-hidden="true">06</span><span class="mname">Solitude</span></a></li>
+    <li><a href="#afterdark"><span class="mknot" aria-hidden="true">07</span><span class="mname">After dark</span></a></li>
+    <li><a href="#workbench"><span class="mknot" aria-hidden="true">08</span><span class="mname">The workbench</span></a></li>
+    <li><a href="#lastpage"><span class="mknot" aria-hidden="true">09</span><span class="mname">The last page</span></a></li>
   </ol>
 </nav>
 
@@ -640,11 +661,41 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
   </div>
 </section>
 
-<!-- ================= 06 · AFTER DARK ================= -->
+<!-- ================= 06 · CHAPTER FOUR: SOLITUDE ================= -->
+<section class="chapter" id="solitude" aria-labelledby="solitude-title">
+  <div class="wrap">
+    <div class="chapter-head reveal">
+      <p class="chapter-no">Chapter Four</p>
+      <h2 class="chapter-title" id="solitude-title">Solitude — one player,<br>no opponent but the shuffle</h2>
+      <span class="margin-note">the card table, lamp lit</span>
+    </div>
+    <div class="prose reveal">
+      <p>Solitaire is the game you play when nobody else is around — or when you'd rather they weren't. One deck, one table, and an opponent who never gloats, because the opponent is just the shuffle. Some hands can be won. Some can't, no matter how clever you are. The cards don't care either way, and there's a strange comfort in that.</p>
+      <p>Every phone version I ever tried wanted to sell me the comfort back: a hint for a coin, a coin for a video, a video for your dignity. So I built the table myself — ten ways to play, from Klondike to Scorpion, with the whole deck face-up about what it costs. Nothing. The hints are free because they're yours.</p>
+      <p>And because this is my harbor, there's a house deck: deep navy, brass rope-work, and the lantern lit on every card back. It's free too, like everything here. The keeper doesn't charge for his own lantern.</p>
+    </div>
+    <p class="reveal-line reveal">Shuffle up. The lamp's already lit.</p>
+    <div class="stage reveal" data-game="Solitude">
+      <img class="poster" src="assets/solitude.jpg" alt="Solitude — a solitaire game on deep navy felt, Grey Harbor lantern card backs face down in the tableau, coffee and a lit lantern at the table's edge" width="1000" height="1400" loading="lazy">
+      <div class="veil">
+        <button class="play-btn" type="button" data-src="https://chipcreates.github.io/Solitude/" data-title="Solitude — playable solitaire game" aria-label="Play Solitude right here on this page">
+          <span class="tri" aria-hidden="true">▶</span> Play Solitude
+        </button>
+      </div>
+    </div>
+    <div class="stage-note">
+      <span class="free">ten variants, zero tolls</span>
+      <a href="https://chipcreates.github.io/Solitude/" target="_blank" rel="noopener">Open Solitude in its own tab ↗</a>
+      <span>Klondike to Scorpion. The house deck is in the Emporium, and it costs what everything here costs.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 · AFTER DARK ================= -->
 <section class="chapter" id="afterdark" aria-labelledby="afterdark-title">
   <div class="wrap">
     <div class="chapter-head reveal">
-      <p class="chapter-no">06 · After dark</p>
+      <p class="chapter-no">07 · After dark</p>
       <h2 class="chapter-title" id="afterdark-title">The storyteller<br>comes out</h2>
       <span class="margin-note">workshop light off, other lamp on</span>
     </div>
@@ -673,11 +724,11 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
   </div>
 </section>
 
-<!-- ================= 07 · THE WORKBENCH ================= -->
+<!-- ================= 08 · THE WORKBENCH ================= -->
 <section class="chapter" id="workbench" aria-labelledby="workbench-title">
   <div class="wrap">
     <div class="chapter-head reveal">
-      <p class="chapter-no">07 · The workbench</p>
+      <p class="chapter-no">08 · The workbench</p>
       <h2 class="chapter-title" id="workbench-title">Still being built</h2>
       <span class="margin-note">mind the shavings, watch your step</span>
     </div>
@@ -695,11 +746,6 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     <div class="bench-cards">
       <article class="bcard reveal">
         <span class="tag">on the bench</span>
-        <h3>Solitude</h3>
-        <p>Solitaire the way it ought to be: a deck, a table, and nobody trying to sell you a hint. Currently being sanded.</p>
-      </article>
-      <article class="bcard reveal">
-        <span class="tag">on the bench</span>
         <h3>GridMind</h3>
         <p>Tic-tac-toe, taken far more seriously than it deserves. That's rather the point of a workshop.</p>
       </article>
@@ -714,11 +760,11 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
   </div>
 </section>
 
-<!-- ================= 08 · THE LAST PAGE ================= -->
+<!-- ================= 09 · THE LAST PAGE ================= -->
 <section class="chapter" id="lastpage" aria-labelledby="lastpage-title">
   <div class="wrap">
     <div class="chapter-head reveal">
-      <p class="chapter-no">08 · The last page</p>
+      <p class="chapter-no">09 · The last page</p>
       <h2 class="chapter-title" id="lastpage-title">Hail the keeper</h2>
       <span class="margin-note">no form to fill, no list to join</span>
     </div>
