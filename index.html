@@ -356,7 +356,27 @@ h1 .cold{color:var(--brass-bright)}
 #solitude .stage-note{color:#a9b6cc}
 @media (max-width:640px){#solitude .stage.playing{aspect-ratio:auto;height:min(78vh,640px);max-width:100%}}
 
-/* ---------- 07 After Dark ---------- */
+
+/* ---------- 07 KingCraft: field board, golden hour ---------- */
+#kingcraft{background:
+  radial-gradient(900px 520px at 50% 0%,rgba(229,184,75,.16),transparent 62%),
+  linear-gradient(180deg,#0b1326,#14261a 16%,#1a2f1e 50%,#0d1b12 86%,#0a0f16)}
+#kingcraft .chapter-no{color:var(--lantern)}
+#kingcraft .chapter-no::after{background:linear-gradient(90deg,var(--lantern),transparent)}
+#kingcraft h2{color:#f3e7cf}
+#kingcraft .prose{color:#d9dfec}
+#kingcraft .margin-note{color:var(--lantern)}
+#kingcraft .stage{
+  aspect-ratio:16/9;max-width:960px;
+  border:1px solid rgba(229,184,75,.55);
+  box-shadow:0 40px 80px rgba(0,0,0,.65),inset 0 0 0 6px rgba(13,27,18,.9),inset 0 0 0 7px rgba(229,184,75,.35);
+}
+#kingcraft .stage.playing{aspect-ratio:16/10;max-width:1024px}
+#kingcraft .stage .poster{object-position:center}
+#kingcraft .stage-note{color:#a9b6cc}
+@media (max-width:640px){#kingcraft .stage{aspect-ratio:4/3}#kingcraft .stage.playing{aspect-ratio:auto;height:min(82vh,680px);max-width:100%}}
+
+/* ---------- 08 After Dark ---------- */
 #afterdark{background:
   radial-gradient(1.6px 1.6px at 12% 18%,#fff 50%,transparent 51%),
   radial-gradient(1.2px 1.2px at 28% 8%,#cfe0ff 50%,transparent 51%),
@@ -479,9 +499,10 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     <a class="knot" href="#tabula" data-ch="04 · Tabula" aria-label="Stop 4, Tabula">04</a>
     <a class="knot" href="#wordsprout" data-ch="05 · Word Sprout" aria-label="Stop 5, Word Sprout">05</a>
     <a class="knot" href="#solitude" data-ch="06 · Solitude" aria-label="Stop 6, Solitude">06</a>
-    <a class="knot" href="#afterdark" data-ch="07 · After dark" aria-label="Stop 7, After dark">07</a>
-    <a class="knot" href="#workbench" data-ch="08 · The workbench" aria-label="Stop 8, The workbench">08</a>
-    <a class="knot" href="#lastpage" data-ch="09 · The last page" aria-label="Stop 9, The last page">09</a>
+    <a class="knot" href="#kingcraft" data-ch="07 · KingCraft" aria-label="Stop 7, KingCraft">07</a>
+    <a class="knot" href="#afterdark" data-ch="08 · After dark" aria-label="Stop 8, After dark">08</a>
+    <a class="knot" href="#workbench" data-ch="09 · The workbench" aria-label="Stop 9, The workbench">09</a>
+    <a class="knot" href="#lastpage" data-ch="10 · The last page" aria-label="Stop 10, The last page">10</a>
   </nav>
   <div class="where" id="rail-where">01 · Arrival</div>
 </div>
@@ -503,9 +524,10 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     <li><a href="#tabula"><span class="mknot" aria-hidden="true">04</span><span class="mname">Tabula</span></a></li>
     <li><a href="#wordsprout"><span class="mknot" aria-hidden="true">05</span><span class="mname">Word Sprout</span></a></li>
     <li><a href="#solitude"><span class="mknot" aria-hidden="true">06</span><span class="mname">Solitude</span></a></li>
-    <li><a href="#afterdark"><span class="mknot" aria-hidden="true">07</span><span class="mname">After dark</span></a></li>
-    <li><a href="#workbench"><span class="mknot" aria-hidden="true">08</span><span class="mname">The workbench</span></a></li>
-    <li><a href="#lastpage"><span class="mknot" aria-hidden="true">09</span><span class="mname">The last page</span></a></li>
+    <li><a href="#kingcraft"><span class="mknot" aria-hidden="true">07</span><span class="mname">KingCraft</span></a></li>
+    <li><a href="#afterdark"><span class="mknot" aria-hidden="true">08</span><span class="mname">After dark</span></a></li>
+    <li><a href="#workbench"><span class="mknot" aria-hidden="true">09</span><span class="mname">The workbench</span></a></li>
+    <li><a href="#lastpage"><span class="mknot" aria-hidden="true">10</span><span class="mname">The last page</span></a></li>
   </ol>
 </nav>
 
@@ -691,11 +713,42 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
   </div>
 </section>
 
-<!-- ================= 07 · AFTER DARK ================= -->
+
+<!-- ================= 07 · KINGCRAFT ================= -->
+<section class="chapter" id="kingcraft" aria-labelledby="kingcraft-title">
+  <div class="wrap">
+    <div class="chapter-head reveal">
+      <p class="chapter-no">Chapter Five</p>
+      <h2 class="chapter-title" id="kingcraft-title">KingCraft — the opponent<br>that confesses</h2>
+      <span class="margin-note">the board is set, the lamp is lit</span>
+    </div>
+    <div class="prose reveal">
+      <p>Every chess app I ever tried wanted to nickel-and-dime me: three free puzzles, then the paywall; an ad between games; a bot that plays like a grandmaster one move and a goldfish the next — and when it "explains" itself, it's making it up. I got tired of being farmed, so I built the whole game myself.</p>
+      <p>KingCraft's opponent tells the truth. Every planned move is checked against the engine's own baseline, and an honesty log records when a plan actually changed the move and exactly what it cost. Seven tiers, five personalities, sixty-four lessons, a hundred and twenty-six rated puzzles, and eighty historic masterpieces to replay, guess, and spar from. It all runs on your device — offline, no account, no ads, no tracking. Your games live in a little database that never leaves your machine.</p>
+      <p>Your board. Your rules. Your move.</p>
+    </div>
+    <p class="reveal-line reveal">Come in from the cold. The toll booths are closed.</p>
+    <div class="stage reveal" data-game="KingCraft">
+      <img class="poster" src="assets/kingcraft.jpg" alt="KingCraft — a carved wooden chess king on a harbor dock at twilight, golden lantern light, lighthouse beam in the distance" width="1400" height="788" loading="lazy">
+      <div class="veil">
+        <button class="play-btn" type="button" data-src="https://chipcreates.github.io/KingCraft/" data-title="KingCraft — playable chess game" aria-label="Play KingCraft right here on this page">
+          <span class="tri" aria-hidden="true">▶</span> Play KingCraft
+        </button>
+      </div>
+    </div>
+    <div class="stage-note">
+      <span class="free">the whole game, zero tolls</span>
+      <a href="https://chipcreates.github.io/KingCraft/" target="_blank" rel="noopener">Open KingCraft in its own tab ↗</a>
+      <span>Also on Windows, Mac, Linux, and Android — <a href="https://github.com/ChipCreates/KingCraft/releases" target="_blank" rel="noopener">downloads on GitHub</a>.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 · AFTER DARK ================= -->
 <section class="chapter" id="afterdark" aria-labelledby="afterdark-title">
   <div class="wrap">
     <div class="chapter-head reveal">
-      <p class="chapter-no">07 · After dark</p>
+      <p class="chapter-no">08 · After dark</p>
       <h2 class="chapter-title" id="afterdark-title">The storyteller<br>comes out</h2>
       <span class="margin-note">workshop light off, other lamp on</span>
     </div>
@@ -728,7 +781,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
 <section class="chapter" id="workbench" aria-labelledby="workbench-title">
   <div class="wrap">
     <div class="chapter-head reveal">
-      <p class="chapter-no">08 · The workbench</p>
+      <p class="chapter-no">09 · The workbench</p>
       <h2 class="chapter-title" id="workbench-title">Still being built</h2>
       <span class="margin-note">mind the shavings, watch your step</span>
     </div>
@@ -764,7 +817,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
 <section class="chapter" id="lastpage" aria-labelledby="lastpage-title">
   <div class="wrap">
     <div class="chapter-head reveal">
-      <p class="chapter-no">09 · The last page</p>
+      <p class="chapter-no">10 · The last page</p>
       <h2 class="chapter-title" id="lastpage-title">Hail the keeper</h2>
       <span class="margin-note">no form to fill, no list to join</span>
     </div>
