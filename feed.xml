@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Grey Harbor — Ship’s Log</title>
+    <link>https://greyharbor.net/log/</link>
+    <description>Free browser games with no ads, no accounts, no subscriptions, and no tracking — updates and releases from Grey Harbor.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 29 Dec 2026 18:39:00 GMT</lastBuildDate>
+    <atom:link href="https://greyharbor.net/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Six chapters tied up, deeper game pages, and an RSS feed</title>
+      <link>https://greyharbor.net/log/#harbor-polish-2026</link>
+      <guid isPermaLink="true">https://greyharbor.net/log/#harbor-polish-2026</guid>
+      <pubDate>Tue, 29 Dec 2026 18:39:00 GMT</pubDate>
+      <description>Every game page on Grey Harbor now carries full specs, controls, modes, and keeper’s notes pulled straight from the workshop repositories — alongside a new quick-jump dock on the front page, an updated Six Chapters intro reel, and a plain RSS feed for following along without tracking.</description>
+    </item>
+
+    <item>
+      <title>Tessera docks at Grey Harbor (Chapter Six)</title>
+      <link>https://greyharbor.net/games/Tessera/</link>
+      <guid isPermaLink="true">https://greyharbor.net/log/#tessera-docked</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Tessera joins the harbor as Chapter Six: a 3D falling-block puzzle that widens as you climb, with Cube, Cylinder, and Pyramid Blast arenas, a Rapier 3D physics Tower, and the Geo sandbox with nine simulated materials. MIT licensed and free in your browser.</description>
+    </item>
+
+    <item>
+      <title>KingCraft — chess with a confession log (Chapter Five)</title>
+      <link>https://greyharbor.net/games/KingCraft/</link>
+      <guid isPermaLink="true">https://greyharbor.net/log/#kingcraft-docked</guid>
+      <pubDate>Mon, 28 Dec 2026 18:00:00 GMT</pubDate>
+      <description>KingCraft runs a Rust/WASM chess engine offline on your device with a confession log, 64 engine-checked lessons, 252 rated puzzles, 80 historic masterpieces, and zero-server remote play.</description>
+    </item>
+
+    <item>
+      <title>Solitude — ten solitaire variants, zero coins (Chapter Four)</title>
+      <link>https://greyharbor.net/games/Solitude/</link>
+      <guid isPermaLink="true">https://greyharbor.net/log/#solitude-docked</guid>
+      <pubDate>Sun, 27 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Klondike through Scorpion on a navy felt table with a Rust/WASM solver for free hints, a Winnable Hand toggle for Klondike, crisp card legibility at large phone text sizes, and the free Grey Harbor lantern house deck.</description>
+    </item>
+  </channel>
+</rss>
