@@ -17,6 +17,28 @@
 <p class="note">Free, obviously. No account, no ads, no tracking. Prefer a bigger window? <a href="https://chipcreates.github.io/backgammon/#/lobby" target="_blank" rel="noopener">Open Tabula in its own tab ↗</a>.</p></section>
 <section class="wrap split" id="reel"><div class="prose"><p class="kicker">From the log</p><h2>The story behind it</h2><p>Backgammon is one of the oldest games there is, and still one of the best. The dice have never once cared about anybody’s feelings. I respect that in a game.</p><p>I modeled every point and checker myself and built the engine from the rules up. The dice, I assure you, are honest — which is more than I can say for most of the internet.</p>
 <div class="keeper-note"><strong>Keeper’s note</strong><p>Play a friend across the table in pass-and-play, or turn on Crawford and Jacoby rules if you want tournament-style stakes. The doubling cube asks more interesting questions than the dice ever do.</p></div>
-<div class="laws"><span><b>No ads</b></span><span><b>No accounts</b></span><span><b>No subscriptions</b></span><span><b>No tracking</b></span></div></div><div><p class="kicker">The reel</p><h2>Watch Tabula</h2><video class="reel" controls preload="none" playsinline poster="/assets/posters/tabula.jpg" aria-label="Tabula reel"><source src="/assets/videos/tabula.mp4" type="video/mp4"></video><div class="social"><a href="https://facebook.com/reel/1575877227702120/" target="_blank" rel="noopener">Facebook reel ↗</a><a href="https://www.instagram.com/reel/DhK2jaAMGzD/" target="_blank" rel="noopener">Instagram reel ↗</a></div></div></section>
+<div class="laws"><span><b>No ads</b></span><span><b>No accounts</b></span><span><b>No subscriptions</b></span><span><b>No tracking</b></span></div></div><div><p class="kicker">The reel</p><h2>Watch Tabula</h2><video class="reel" controls preload="none" playsinline poster="/assets/posters/tabula.jpg" aria-label="Tabula reel"><source src="/assets/videos/tabula.mp4" type="video/mp4"></video><div class="social"><a href="https://facebook.com/reel/1575877227702120/" target="_blank" rel="noopener">Facebook reel ↗</a><a href="https://www.instagram.com/reel/DhK2jaAMGzD/" target="_blank" rel="noopener">Instagram reel ↗</a><a href="https://github.com/ChipCreates/backgammon/releases/latest" target="_blank" rel="noopener">Downloads ↗</a></div></div></section>
+<section class="wrap" id="details"><p class="kicker">Around the table</p><h2>Rules, levels &amp; controls</h2>
+<div class="details-grid">
+  <div class="detail-card"><h3>Match play</h3><ul>
+    <li>Matches to <b>3, 5, 7, or 11 points</b> with gammons (2×), backgammons (3×), and doubling cube up to 64.</li>
+    <li><b>Crawford rule</b> on by default; optional <b>Jacoby rule</b> toggle per table.</li>
+    <li>Up to <b>8 local players</b> and <b>8 saved matches</b> in progress, with local leaderboards and JSON backup/export.</li>
+    <li>First-run 6-step interactive tour covering opening roll, hitting, bar entry, bear-off, and doubling.</li>
+  </ul></div>
+  <div class="detail-card"><h3>Computer levels</h3><ul>
+    <li><b>Easy</b> — pip/blot heuristic; never offers a double.</li>
+    <li><b>Medium</b> — engine evaluator plus heuristic cube policy.</li>
+    <li><b>Hard</b> — bounded 2-ply expectimax over the opponent’s next roll.</li>
+    <li>Optional <b>Hint</b> button and post-game <b>Replay &amp; move review</b> built from the engine’s operation log.</li>
+  </ul></div>
+  <div class="detail-card"><h3>Controls &amp; cameras</h3><ul>
+    <li>Click/tap a checker, then a highlighted destination.</li>
+    <li>Press <code>B</code> (or tap the tray) to bear off; press <code>M</code> for the full keyboard-friendly move list.</li>
+    <li>Drag to orbit, scroll/pinch to zoom, and switch between <b>iso, top, and low</b> camera views.</li>
+    <li>Adaptive quality adjusts automatically to your GPU, plus a <b>Reduce motion</b> option.</li>
+  </ul></div>
+  <div class="detail-card"><h3>Built &amp; available on</h3><p>Blender/Cycles 3D assets rendered in Three.js with a Rust rules engine checked by fuzzing and brute-force tests (MIT license).</p><p>Installable <b>Web/PWA</b> (including iOS), plus native builds for <b>Linux, Windows, macOS, and Android</b> on <a href="https://github.com/ChipCreates/backgammon/releases/latest" target="_blank" rel="noopener">GitHub Releases ↗</a>.</p></div>
+</div></section>
 <nav class="pager wrap" aria-label="More games"><a href="/games/Arctron/">← Arctron</a><a href="/games/">All six games</a><a href="/games/WordSprout/">Word Sprout →</a></nav>
 <script>document.querySelector('.play-btn').addEventListener('click',function(){var s=this.closest('.stage');var f=document.createElement('iframe');f.src=this.dataset.src;f.title=this.dataset.title;f.allow='fullscreen; autoplay; gamepad';s.replaceChildren(f);f.focus();});</script></main><footer><div class="wrap"><span>Grey Harbor — games, software &amp; stories by Chip Spencer, former sailor, still salty.</span><span>No ads · No accounts · No subscriptions · No tracking</span></div></footer></body></html>
