@@ -5,8 +5,16 @@
     <link>https://greyharbor.net/log/</link>
     <description>Free browser games with no ads, no accounts, no subscriptions, and no tracking — updates and releases from Grey Harbor.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:39:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:41:46 GMT</lastBuildDate>
     <atom:link href="https://greyharbor.net/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>The keeper counts to six</title>
+      <link>https://greyharbor.net/log/#six-chapters-reel</link>
+      <guid isPermaLink="true">https://greyharbor.net/log/#six-chapters-reel</guid>
+      <pubDate>Tue, 29 Dec 2026 18:41:46 GMT</pubDate>
+      <description>The harbor’s introduction reel has been re-cut to six chapters, with Tessera docking as Chapter Six before the lighthouse finale. The new cut replaced the Five Chapters version on the front page, Facebook, Instagram, Threads, and YouTube, and every game reel now links straight to its own game page.</description>
+    </item>
 
     <item>
       <title>Six chapters tied up, deeper game pages, and an RSS feed</title>
