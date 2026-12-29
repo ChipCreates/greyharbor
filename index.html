@@ -21,7 +21,7 @@
 :root{
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --hand:"Segoe Print","Bradley Hand","Apple Chancery","Comic Sans MS",cursive;
+  --hand:"Segoe Print","Bradley Hand","Apple Chancery",Georgia,serif;
   --ink:#e9e2d0;
   --ink-dim:#b9b09a;
   --harbor-deep:#0d1622;
@@ -212,6 +212,16 @@ h1 .cold{color:var(--brass-bright)}
   transition:border-color .25s,background .25s;
 }
 .wander:hover{border-color:var(--lantern);background:rgba(10,17,26,.7)}
+.wander.primary{
+  color:#1a1206;background:linear-gradient(180deg,#ffd9a0,var(--lantern));
+  border-color:var(--lantern);font-weight:700;
+  box-shadow:0 12px 28px rgba(0,0,0,.45),0 0 0 1px rgba(255,217,160,.6) inset;
+}
+.wander.primary:hover{
+  background:linear-gradient(180deg,#ffe4b8,#ffbe6f);
+  border-color:#ffd9a0;transform:translateY(-1px);
+  box-shadow:0 16px 34px rgba(0,0,0,.5),0 0 22px rgba(255,180,94,.4);
+}
 .wander .arr{animation:bob 2.4s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
 
@@ -409,7 +419,7 @@ h1 .cold{color:var(--brass-bright)}
   radial-gradient(1.4px 1.4px at 36% 38%,#fff 50%,transparent 51%),
   radial-gradient(1.1px 1.1px at 68% 44%,#cfe0ff 50%,transparent 51%),
   radial-gradient(900px 520px at 50% -6%,rgba(70,100,180,.28),transparent 62%),
-  linear-gradient(180deg,#cfd8b4,#101a33 13%,#0b1326 55%,#0a1120 88%,#0d141d)}
+  linear-gradient(180deg,#0a0f16,#101a33 13%,#0b1326 55%,#0a1120 88%,#0d141d)}
 #afterdark .chapter-no{color:#9db8e8}
 #afterdark .chapter-no::after{background:linear-gradient(90deg,#9db8e8,transparent)}
 #afterdark h2{color:#eef2ff}
@@ -431,7 +441,7 @@ h1 .cold{color:var(--brass-bright)}
   font-style:italic;color:#eef2ff;border-left:3px solid var(--lantern);padding-left:1.4rem;
 }
 
-/* ---------- 08 The Workbench ---------- */
+/* ---------- 10 The Workbench ---------- */
 #workbench{background:
   repeating-linear-gradient(0deg,rgba(140,170,210,.07) 0 1px,transparent 1px 44px),
   repeating-linear-gradient(90deg,rgba(140,170,210,.07) 0 1px,transparent 1px 44px),
@@ -454,7 +464,7 @@ h1 .cold{color:var(--brass-bright)}
 .bcard h3{margin:.2rem 0 .55rem;font-size:1.4rem;color:#f0ead8;font-weight:600}
 .bcard p{margin:0;color:var(--ink-dim);font-size:1rem;line-height:1.65}
 
-/* ---------- 09 The Last Page ---------- */
+/* ---------- 11 The Last Page ---------- */
 #lastpage{background:
   radial-gradient(900px 520px at 50% 0%,rgba(255,180,94,.15),transparent 62%),
   linear-gradient(180deg,#101820,#131e2a 20%,#0d1622)}
@@ -504,6 +514,57 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
 .teaser-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.5rem;margin-top:2.5rem}
 .teaser-grid figure{margin:0}.teaser-grid figcaption{font-family:var(--sans);color:var(--ink-dim);margin-top:.7rem}
 @media(max-width:820px){.keeper-layout{grid-template-columns:1fr}}
+
+/* compact 6-game quick-jump strip below hero */
+.dock-strip{
+  position:relative;
+  background:linear-gradient(180deg,var(--harbor-deep),#0f1a27);
+  border-top:1px solid rgba(201,163,92,.22);
+  border-bottom:1px solid rgba(201,163,92,.22);
+  padding:2.2rem 0 2.6rem;
+}
+.dock-strip-head{
+  display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  margin-bottom:1.15rem;
+}
+.dock-strip-head .label{
+  font-family:var(--sans);font-size:.74rem;font-weight:700;
+  letter-spacing:.32em;text-transform:uppercase;color:var(--brass);margin:0;
+}
+.dock-strip-head a{
+  font-family:var(--sans);font-size:.82rem;text-decoration:none;
+  color:var(--ink-dim);letter-spacing:.04em;transition:color .2s;
+}
+.dock-strip-head a:hover{color:var(--brass-bright)}
+.dock-grid{
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.9rem;
+}
+@media (max-width:1080px){.dock-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.dock-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}}
+.dock-card{
+  display:flex;flex-direction:column;text-decoration:none;
+  background:linear-gradient(170deg,rgba(24,38,53,.9),rgba(13,22,34,.95));
+  border:1px solid rgba(201,163,92,.32);border-radius:11px;overflow:hidden;
+  box-shadow:0 12px 26px rgba(0,0,0,.35);
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.dock-card:hover{
+  transform:translateY(-3px);
+  border-color:rgba(255,180,94,.72);
+  box-shadow:0 18px 34px rgba(0,0,0,.48),0 0 22px rgba(255,180,94,.16);
+}
+.dock-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#080e16}
+.dock-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.dock-card:hover .thumb img{transform:scale(1.05)}
+.dock-card .meta{padding:.65rem .78rem .72rem}
+.dock-card strong{
+  display:block;font-family:var(--serif);font-size:1.02rem;line-height:1.2;
+  color:var(--ink);font-weight:600;
+}
+.dock-card span{
+  display:block;font-family:var(--sans);font-size:.72rem;color:var(--ink-dim);
+  margin-top:.18rem;line-height:1.3;
+}
 </style></head>
 <body>
 <a class="skip" href="#arrival">Skip to the harbor</a>
@@ -578,13 +639,49 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     <p class="toll">The toll booths are closed.</p>
     <div class="opening">
       <p><span class="welcome">Welcome to Grey Harbor.</span> The weather's not always pleasant, the dock boards creak, and there's probably something in the workshop that shouldn't be plugged in. But the coffee is hot, the door is open, and nobody here is going to ask you to accept cookies, watch an advertisement, or sign up for a free trial that expires in eleven minutes.</p>
-      <p>I'm a maker of games, software, stories, and occasionally questionable experiments. This is where they come together. Wander around. Pick up something interesting. Play a game.</p>
+      <p>I make free browser games, honest tools, and late-night stories. Everything works right here in your tab—pick a game below, or wander down the dock.</p>
       <p>You're welcome here.</p>
     </div>
-    <div style="display:flex;gap:.8rem;flex-wrap:wrap"><a class="wander" href="/games/">Jump to games <span class="arr" aria-hidden="true">→</span></a><a class="wander" href="#keeper">Meet the keeper</a><a class="wander" href="#why">Wander down the dock <span class="arr" aria-hidden="true">↓</span></a></div>
+    <div style="display:flex;gap:.8rem;flex-wrap:wrap"><a class="wander primary" href="/games/">Jump to games <span class="arr" aria-hidden="true">→</span></a><a class="wander" href="#keeper">Meet the keeper</a><a class="wander" href="#why">Wander down the dock <span class="arr" aria-hidden="true">↓</span></a></div>
   </div>
 </section>
 
+
+<!-- compact quick-jump dock: straight to any of the six games -->
+<section class="dock-strip" aria-label="Quick jump to games">
+  <div class="wrap">
+    <div class="dock-strip-head">
+      <p class="label">At the dock · Six free browser games</p>
+      <a href="/games/">Browse all six pages →</a>
+    </div>
+    <div class="dock-grid">
+      <a class="dock-card" href="#arctron">
+        <div class="thumb"><img src="assets/arctron.jpg" alt="" loading="lazy"></div>
+        <div class="meta"><strong>Arctron</strong><span>Vector shooter</span></div>
+      </a>
+      <a class="dock-card" href="#tabula">
+        <div class="thumb"><img src="assets/tabula.jpg" alt="" loading="lazy"></div>
+        <div class="meta"><strong>Tabula</strong><span>3D backgammon</span></div>
+      </a>
+      <a class="dock-card" href="#wordsprout">
+        <div class="thumb"><img src="assets/wordsprout.jpg" alt="" loading="lazy"></div>
+        <div class="meta"><strong>Word Sprout</strong><span>Word search garden</span></div>
+      </a>
+      <a class="dock-card" href="#solitude">
+        <div class="thumb"><img src="assets/solitude.jpg" alt="" style="object-position:center 32%" loading="lazy"></div>
+        <div class="meta"><strong>Solitude</strong><span>Ten solitaires</span></div>
+      </a>
+      <a class="dock-card" href="#kingcraft">
+        <div class="thumb"><img src="assets/kingcraft.jpg" alt="" loading="lazy"></div>
+        <div class="meta"><strong>KingCraft</strong><span>Honest chess</span></div>
+      </a>
+      <a class="dock-card" href="#tessera">
+        <div class="thumb"><img src="assets/tessera.jpg" alt="" loading="lazy"></div>
+        <div class="meta"><strong>Tessera</strong><span>3D block tower</span></div>
+      </a>
+    </div>
+  </div>
+</section>
 
 <!-- keeper introduction: the Six Chapters reel, docked on the front page -->
 <section class="chapter" id="keeper" aria-labelledby="keeper-title">
@@ -594,8 +691,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
       <h2 class="chapter-title" id="keeper-title">Six chapters tied up<br>at Grey Harbor</h2>
       <span class="margin-note">the keeper, speaking for himself</span>
       <div class="prose" style="margin-top:1.6rem">
-        <p>That's me in the lantern light, introducing the harbor the way I introduced it on Facebook and Instagram. Six chapters now — Tessera docked as the latest.</p>
-        <p>Each game now has its own page, with its own reel aboard. Start with the keeper, then wander the dock.</p>
+        <p>That's me in the lantern light—six games tied up at the dock, built one quiet morning at a time. Press play for the sixty-second tour, then pick whichever cabinet catches your eye.</p>
       </div>
       <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem">
         <a class="wander" href="/games/">Browse all six games →</a>
@@ -663,7 +759,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     <div class="prose reveal">
       <p>Every weekend in San Diego went the same way: pizza and a beer, a midnight movie, and then the arcade next door to the theater. Other fellows had their cabinets. I always ended up at Tempest, spinning the knob, watching those bright vector lines rush up the tube toward me.</p>
       <p>I fed that machine enough quarters to make a down payment on it. It never once asked me to watch an advertisement, and it never pretended I was one more payment away from being good at it. You got better or you got blown up. Honest work.</p>
-      <p>Arctron is my tribute to those nights. It's an original game, not a copy — twelve shapes of arena, enemies with names and habits, a zap bomb for when it all goes sideways. Pure reflexes. No shop, no continues, no mercy. Just one more try, which remains the oldest sentence in gaming.</p>
+      <p>Arctron is my tribute to those nights. It's an original game, not a copy — twelve tube shapes, four kinds of trouble, a zap bomb for when it all goes sideways, and a Daily Challenge when you want to test yourself against the same wave. Pure reflexes. No shop, no continues, no mercy. Just one more try, which remains the oldest sentence in gaming.</p>
     </div>
     <p class="reveal-line reveal">The cabinet's right here. No quarters required.</p>
     <div class="stage reveal" data-game="Arctron">
@@ -706,7 +802,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
       </div>
     </div>
     <div class="stage-note">
-      <span class="free">a game made to be played, not monetized</span>
+      <span class="free">honest dice — exactly two of them, mind you</span>
       <a href="https://chipcreates.github.io/backgammon/#/lobby" target="_blank" rel="noopener">Open Tabula in its own tab ↗</a>
       <a href="/games/Tabula/">Visit the Tabula page →</a>
       <span>Play a friend across the table, or take on the computer. Crawford and Jacoby rules aboard, for the purists.</span>
@@ -724,7 +820,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     </div>
     <div class="prose reveal">
       <p>Not every game should raise your heart rate. Some of us have had enough excitement, thanks.</p>
-      <p>This one started as a protest. I was tired of watching ads in games, so I built a simple word search in a day, just to prove a point — and then it kept growing. Categories upon categories, a little greenhouse that fills in as you play, bonus words hiding in every grid for the folks who can't leave a puzzle half-finished. You know who you are.</p>
+      <p>This one started as a protest. I was tired of watching ads in games, so I built a simple word search in a day, just to prove a point — and then it kept growing. 113 categories, over 125,000 bonus words hiding in the grids, and a little greenhouse that fills in as you play. For the folks who can't leave a puzzle half-finished — you know who you are.</p>
       <p>But the heart of it never changed. It's for the quiet hours: coffee, a porch, a puzzle. You find the words and the garden grows a little. There's no timer and nobody to race. It's done when you decide it is.</p>
     </div>
     <p class="reveal-line reveal">Sit a spell. Find a word or two.</p>
@@ -755,7 +851,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     </div>
     <div class="prose reveal">
       <p>Solitaire is the game you play when nobody else is around — or when you'd rather they weren't. One deck, one table, and an opponent who never gloats, because the opponent is just the shuffle. Some hands can be won. Some can't, no matter how clever you are. The cards don't care either way, and there's a strange comfort in that.</p>
-      <p>Every phone version I ever tried wanted to sell me the comfort back: a hint for a coin, a coin for a video, a video for your dignity. So I built the table myself — ten ways to play, from Klondike to Scorpion, with the whole deck face-up about what it costs. Nothing. The hints are free because they're yours.</p>
+      <p>Every phone version I ever tried wanted to sell me the comfort back: a hint for a coin, a coin for a video, a video for your dignity. So I built the table myself — ten ways to play, from Klondike to Scorpion, with a Winnable hand option when the shuffle has been rude enough and cards that stay legible even with large phone text. The hints are free because they're yours.</p>
       <p>And because this is my harbor, there's a house deck: deep navy, brass rope-work, and the lantern lit on every card back. It's free too, like everything here. The keeper doesn't charge for his own lantern.</p>
     </div>
     <p class="reveal-line reveal">Shuffle up. The lamp's already lit.</p>
@@ -771,7 +867,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
       <span class="free">ten variants, zero tolls</span>
       <a href="https://chipcreates.github.io/Solitude/" target="_blank" rel="noopener">Open Solitude in its own tab ↗</a>
       <a href="/games/Solitude/">Visit the Solitude page →</a>
-      <span>Klondike to Scorpion. The house deck is in the Emporium, and it costs what everything here costs.</span>
+      <span>Klondike to Scorpion. The house deck is in the Emporium (the harbor's free theme drawer).</span>
     </div>
   </div>
 </section>
@@ -787,10 +883,10 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     </div>
     <div class="prose reveal">
       <p>Every chess app I ever tried wanted to nickel-and-dime me: three free puzzles, then the paywall; an ad between games; a bot that plays like a grandmaster one move and a goldfish the next — and when it "explains" itself, it's making it up. I got tired of being farmed, so I built the whole game myself.</p>
-      <p>KingCraft's opponent tells the truth. Every planned move is checked against the engine's own baseline, and an honesty log records when a plan actually changed the move and exactly what it cost. Seven tiers, five personalities, sixty-four lessons, two hundred and fifty-two rated puzzles, and eighty historic masterpieces to replay, guess, and spar from. It all runs on your device — offline, no account, no ads, no tracking. Your games live in a little database that never leaves your machine.</p>
+      <p>KingCraft's opponent tells the truth. Every planned move is checked against the engine's own baseline, and a confession log records when a plan actually changed the move and exactly what it cost. Seven tiers, five personalities, 64 lessons, 252 rated puzzles, 80 historic masterpieces to replay, guess, and spar from — plus remote play against a real human. It all runs on your device, offline, with your games tucked into a little database right where you sit.</p>
       <p>Your board. Your rules. Your move.</p>
     </div>
-    <p class="reveal-line reveal">Come in from the cold. The toll booths are closed.</p>
+    <p class="reveal-line reveal">White to move. No clock, no coin slot.</p>
     <div class="stage reveal" data-game="KingCraft">
       <img class="poster" src="assets/kingcraft.jpg" alt="KingCraft — a carved wooden chess king on a harbor dock at twilight, golden lantern light, lighthouse beam in the distance" width="1400" height="788" loading="lazy">
       <div class="veil">
@@ -836,6 +932,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
       <span class="free">three dimensions, zero tolls</span>
       <a href="https://chipcreates.github.io/Tessera/" target="_blank" rel="noopener">Open Tessera in its own tab ↗</a>
       <a href="/games/Tessera/">Visit the Tessera page →</a>
+      <span>Mouse, touch, or keyboard. Start in Classic; stay for the collapse.</span>
     </div>
   </div>
 </section>
@@ -850,13 +947,13 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     </div>
     <div class="prose reveal">
       <p>When the tools go down for the night, the harbor doesn't go quiet — it changes key. Games are one way of telling stories. Writing is another, and I've never been able to leave either one alone.</p>
-      <p>So after dark you'll find the other cargo this place carries: horror shorts and animated tales on YouTube, a narrative podcast, and fifteen stories shelved over at Plotworx. Cosmic dread, twisted fairy tales, and whatever else washes up. Same keeper. Different lamp.</p>
+      <p>So after dark you'll find the other cargo this place carries: horror shorts and animated tales on YouTube, and fifteen stories shelved over at Plotworx. Cosmic dread, twisted fairy tales, and whatever else washes up. Same keeper. Different lamp.</p>
     </div>
     <div class="lantern-cards">
       <a class="lcard reveal" href="https://www.youtube.com/@GreyHarborAfterDark" target="_blank" rel="noopener" aria-label="Watch Grey Harbor After Dark on YouTube (opens in a new tab)">
         <div class="lamp" aria-hidden="true">🏮</div>
         <h3>Grey Harbor After Dark</h3>
-        <p>Horror shorts, animated tales of cosmic dread and twisted fairy tales — including <em>The Red Harvest</em> — on YouTube, formerly Stories from the Dreamatorium. Best taken after dark, with the door shut and something warm in hand. After Dark does not do jump scares for cheap. It does dread the slow way, the way the tide comes in.</p>
+        <p>Horror shorts, animated tales of cosmic dread, and twisted fairy tales — including <em>The Red Harvest</em> — best taken after dark with the door shut and something warm in hand. No cheap jump scares here; dread comes the slow way, the way the tide comes in. <small>(Formerly Stories from the Dreamatorium.)</small></p>
         <span class="go">Watch Grey Harbor After Dark on YouTube ↗</span>
       </a>
       <a class="lcard reveal" href="https://plotworx.org/#stories" target="_blank" rel="noopener" aria-label="Read the fifteen stories shelved at Plotworx (opens in a new tab)">
@@ -906,7 +1003,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
       <article class="bcard reveal">
         <span class="tag">the big one</span>
         <h3>Plotworx</h3>
-        <p>A workshop for building tools for writers, storytellers, and creators — that's the larger undertaking. Quill, a word processor taking shape inside it, is just one of the tools. No subscriptions, no rented software, no nonsense. Just tools built to serve the people using them. Still on the bench, still growing teeth.</p>
+        <p>A workshop of distraction-free writing tools — no subscriptions, no cloud lock-in, no rented software. You've already seen its story shelf up above in After Dark; Quill, its flagship word processor, is already taking shape on the bench.</p>
         <a class="peek" href="https://plotworx.org" target="_blank" rel="noopener">Visit Plotworx ↗</a><br>
         <a class="peek" href="https://github.com/ChipCreates/plotworx-quill" target="_blank" rel="noopener">Peek at Quill, one tool in the workshop, on GitHub ↗</a>
       </article>
@@ -928,7 +1025,7 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
         <div class="hello-row">
           <a class="hello" href="https://www.instagram.com/chipspencer/" target="_blank" rel="noopener">📷 Say hello on Instagram</a>
           <a class="hello" href="https://facebook.com/chip.spencer.743824" target="_blank" rel="noopener">⚓ Say hello on Facebook</a>
-          <a class="hello" href="https://ko-fi.com/greyharbor" target="_blank" rel="noopener">☕ Keep the lantern lit — buy the keeper a coffee</a>
+          <a class="hello" href="https://ko-fi.com/greyharbor" target="_blank" rel="noopener">☕ Buy the keeper a coffee</a>
         </div>
         <p class="hand">The games stay free either way. Coffee just keeps the light burning.</p>
         <p class="hand">— and if a game gave you trouble, or gave you joy, either report is welcome. Both help.</p>
