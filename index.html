@@ -376,7 +376,26 @@ h1 .cold{color:var(--brass-bright)}
 #kingcraft .stage-note{color:#a9b6cc}
 @media (max-width:640px){#kingcraft .stage{aspect-ratio:4/3}#kingcraft .stage.playing{aspect-ratio:auto;height:min(82vh,680px);max-width:100%}}
 
-/* ---------- 08 After Dark ---------- */
+/* ---------- 08 Tessera: neon tower, deep violet ---------- */
+#tessera{background:
+  radial-gradient(900px 520px at 50% 0%,rgba(150,90,255,.18),transparent 62%),
+  linear-gradient(180deg,#0a0f16,#160f2e 16%,#1d1440 50%,#0d0a24 86%,#0a0f16)}
+#tessera .chapter-no{color:#c9a0ff}
+#tessera .chapter-no::after{background:linear-gradient(90deg,#c9a0ff,transparent)}
+#tessera h2{color:#f0e9ff}
+#tessera .prose{color:#d9dfec}
+#tessera .margin-note{color:#c9a0ff}
+#tessera .stage{
+  aspect-ratio:16/10;max-width:960px;
+  border:1px solid rgba(180,130,255,.55);
+  box-shadow:0 40px 80px rgba(0,0,0,.65),inset 0 0 0 6px rgba(13,10,36,.9),inset 0 0 0 7px rgba(180,130,255,.35);
+}
+#tessera .stage.playing{aspect-ratio:16/10;max-width:1024px}
+#tessera .stage .poster{object-position:center}
+#tessera .stage-note{color:#a9b6cc}
+@media (max-width:640px){#tessera .stage{aspect-ratio:4/3}#tessera .stage.playing{aspect-ratio:auto;height:min(82vh,680px);max-width:100%}}
+
+/* ---------- 09 After Dark ---------- */
 #afterdark{background:
   radial-gradient(1.6px 1.6px at 12% 18%,#fff 50%,transparent 51%),
   radial-gradient(1.2px 1.2px at 28% 8%,#cfe0ff 50%,transparent 51%),
@@ -500,9 +519,10 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     <a class="knot" href="#wordsprout" data-ch="05 · Word Sprout" aria-label="Stop 5, Word Sprout">05</a>
     <a class="knot" href="#solitude" data-ch="06 · Solitude" aria-label="Stop 6, Solitude">06</a>
     <a class="knot" href="#kingcraft" data-ch="07 · KingCraft" aria-label="Stop 7, KingCraft">07</a>
-    <a class="knot" href="#afterdark" data-ch="08 · After dark" aria-label="Stop 8, After dark">08</a>
-    <a class="knot" href="#workbench" data-ch="09 · The workbench" aria-label="Stop 9, The workbench">09</a>
-    <a class="knot" href="#lastpage" data-ch="10 · The last page" aria-label="Stop 10, The last page">10</a>
+    <a class="knot" href="#tessera" data-ch="08 · Tessera" aria-label="Stop 8, Tessera">08</a>
+    <a class="knot" href="#afterdark" data-ch="09 · After dark" aria-label="Stop 9, After dark">09</a>
+    <a class="knot" href="#workbench" data-ch="10 · The workbench" aria-label="Stop 10, The workbench">10</a>
+    <a class="knot" href="#lastpage" data-ch="11 · The last page" aria-label="Stop 11, The last page">11</a>
   </nav>
   <div class="where" id="rail-where">01 · Arrival</div>
 </div>
@@ -525,9 +545,10 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     <li><a href="#wordsprout"><span class="mknot" aria-hidden="true">05</span><span class="mname">Word Sprout</span></a></li>
     <li><a href="#solitude"><span class="mknot" aria-hidden="true">06</span><span class="mname">Solitude</span></a></li>
     <li><a href="#kingcraft"><span class="mknot" aria-hidden="true">07</span><span class="mname">KingCraft</span></a></li>
-    <li><a href="#afterdark"><span class="mknot" aria-hidden="true">08</span><span class="mname">After dark</span></a></li>
-    <li><a href="#workbench"><span class="mknot" aria-hidden="true">09</span><span class="mname">The workbench</span></a></li>
-    <li><a href="#lastpage"><span class="mknot" aria-hidden="true">10</span><span class="mname">The last page</span></a></li>
+    <li><a href="#tessera"><span class="mknot" aria-hidden="true">08</span><span class="mname">Tessera</span></a></li>
+    <li><a href="#afterdark"><span class="mknot" aria-hidden="true">09</span><span class="mname">After dark</span></a></li>
+    <li><a href="#workbench"><span class="mknot" aria-hidden="true">10</span><span class="mname">The workbench</span></a></li>
+    <li><a href="#lastpage"><span class="mknot" aria-hidden="true">11</span><span class="mname">The last page</span></a></li>
   </ol>
 </nav>
 
@@ -744,11 +765,42 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
   </div>
 </section>
 
-<!-- ================= 08 · AFTER DARK ================= -->
+
+<!-- ================= 08 · TESSERA ================= -->
+<section class="chapter" id="tessera" aria-labelledby="tessera-title">
+  <div class="wrap">
+    <div class="chapter-head reveal">
+      <p class="chapter-no">Chapter Six</p>
+      <h2 class="chapter-title" id="tessera-title">Tessera — stack it, blast it,<br>watch it fall</h2>
+      <span class="margin-note">the tower, mid-collapse</span>
+    </div>
+    <div class="prose reveal">
+      <p>Some games you play flat. This one stands up.</p>
+      <p>Blocks fall, towers rise, and every piece you place is a promise the physics may not keep. Complete a plane and the whole layer blasts out — and everything above it comes down in a heap of wood, stone, rubber, steel, and glass, each material behaving like itself. Tetris met Jenga in my workshop and, against my better judgment, they got along.</p>
+      <p>It starts as a well you know how to read. Then the board widens, the materials get real, and the tower starts making decisions of its own. Classic, Campaign, Blast, Tower — and out back, Geo, a 3D physics playground for when you just want to knock things over on purpose.</p>
+      <p>No ads. No accounts. No quarters. Just gravity, which charges everybody the same.</p>
+    </div>
+    <p class="reveal-line reveal">Stack it. Blast it. Watch it collapse.</p>
+    <div class="stage reveal" data-game="Tessera">
+      <img class="poster" src="https://chipcreates.github.io/Tessera/brand/splash-horizontal.webp" alt="Tessera — a towering stack of glowing 3D blocks mid-blast, pieces flying over a neon grid city" width="1600" height="1000" loading="lazy">
+      <div class="veil">
+        <button class="play-btn" type="button" data-src="https://chipcreates.github.io/Tessera/" data-title="Tessera — playable 3D block blast and tower game" aria-label="Play Tessera right here on this page">
+          <span class="tri" aria-hidden="true">▶</span> Play Tessera
+        </button>
+      </div>
+    </div>
+    <div class="stage-note">
+      <span class="free">three dimensions, zero tolls</span>
+      <a href="https://chipcreates.github.io/Tessera/" target="_blank" rel="noopener">Open Tessera in its own tab ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 · AFTER DARK ================= -->
 <section class="chapter" id="afterdark" aria-labelledby="afterdark-title">
   <div class="wrap">
     <div class="chapter-head reveal">
-      <p class="chapter-no">08 · After dark</p>
+      <p class="chapter-no">09 · After dark</p>
       <h2 class="chapter-title" id="afterdark-title">The storyteller<br>comes out</h2>
       <span class="margin-note">workshop light off, other lamp on</span>
     </div>
@@ -777,11 +829,11 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
   </div>
 </section>
 
-<!-- ================= 08 · THE WORKBENCH ================= -->
+<!-- ================= 10 · THE WORKBENCH ================= -->
 <section class="chapter" id="workbench" aria-labelledby="workbench-title">
   <div class="wrap">
     <div class="chapter-head reveal">
-      <p class="chapter-no">09 · The workbench</p>
+      <p class="chapter-no">10 · The workbench</p>
       <h2 class="chapter-title" id="workbench-title">Still being built</h2>
       <span class="margin-note">mind the shavings, watch your step</span>
     </div>
@@ -798,11 +850,6 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
     </div>
     <div class="bench-cards">
       <article class="bcard reveal">
-        <span class="tag">on the bench</span>
-        <h3>GridMind</h3>
-        <p>Tic-tac-toe, taken far more seriously than it deserves. That's rather the point of a workshop.</p>
-      </article>
-      <article class="bcard reveal">
         <span class="tag">the big one</span>
         <h3>Plotworx</h3>
         <p>A workshop for building tools for writers, storytellers, and creators — that's the larger undertaking. Quill, a word processor taking shape inside it, is just one of the tools. No subscriptions, no rented software, no nonsense. Just tools built to serve the people using them. Still on the bench, still growing teeth.</p>
@@ -813,11 +860,11 @@ footer .fine{font-family:var(--sans);font-size:.85rem;color:#7d7663}
   </div>
 </section>
 
-<!-- ================= 09 · THE LAST PAGE ================= -->
+<!-- ================= 11 · THE LAST PAGE ================= -->
 <section class="chapter" id="lastpage" aria-labelledby="lastpage-title">
   <div class="wrap">
     <div class="chapter-head reveal">
-      <p class="chapter-no">10 · The last page</p>
+      <p class="chapter-no">11 · The last page</p>
       <h2 class="chapter-title" id="lastpage-title">Hail the keeper</h2>
       <span class="margin-note">no form to fill, no list to join</span>
     </div>
